@@ -298,9 +298,3 @@ outfit "Onslaught Turret"
 		"firing heat" 20
 		"shield damage" 33
 		"hull damage" 37
-
-shipyard "wormholes test"
-	"Heliarch Executioner"
-	
-planet "New Boston"
-	add shipyard "wormholes test"
